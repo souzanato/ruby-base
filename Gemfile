@@ -64,7 +64,7 @@ group :development, :test do
   gem "letter_opener", "~> 1.10"
 end
 
-gem "dotenv", "~> 3.1"
+gem "dotenv", "~> 3.2"
 
 gem "devise", "~> 4.9"
 
